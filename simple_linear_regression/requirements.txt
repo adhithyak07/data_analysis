@@ -1,6 +1,0 @@
-pandas
-streamlit
-seaborn
-scikit_learn 
-matplotlib
-numpy
